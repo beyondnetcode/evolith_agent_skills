@@ -24,7 +24,7 @@ Protocolo: 1) elige la skill cuya description encaje con la tarea; 2) lee su SKI
 
 ## Seguridad
 
-- [seguridad-aplicaciones](skills/seguridad/seguridad-aplicaciones/SKILL.md): Criterio de diseño seguro para aplicaciones — validación de archivos subidos (magic bytes, Content-Type decidido por el servidor, nosniff, attachment, dominio sandbox, cuarentena, políglotas, SVG/HTML/Office/PDF) y autenticación con tokens (JWT de vida…
+- [seguridad-aplicaciones](skills/seguridad/seguridad-aplicaciones/SKILL.md): Criterio de seguridad para aplicaciones y suites SaaS multitenant — aislamiento por inquilino (tenant desde el token verificado, filtros fail-closed, RLS, inquilino en cachés, colas, idempotencia y auditoría, acceso de soporte, baja de inquilinos), OAuth…
 
 ## Código
 

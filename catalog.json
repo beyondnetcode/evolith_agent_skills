@@ -24,7 +24,7 @@
     {
       "id": "seguridad",
       "nombre": "Seguridad",
-      "descripcion": "Seguridad de aplicaciones: autenticación, sesiones y tokens, validación de entradas y archivos."
+      "descripcion": "Seguridad de aplicaciones y de suites SaaS: autenticación, sesiones, tokens y OAuth/OIDC, aislamiento multitenant, validación de entradas y archivos, cadena de suministro y revisiones OWASP ASVS."
     },
     {
       "id": "codigo",
@@ -235,18 +235,24 @@
     {
       "name": "seguridad-aplicaciones",
       "categoria": "seguridad",
-      "description": "Criterio de diseño seguro para aplicaciones — validación de archivos subidos (magic bytes, Content-Type decidido por el servidor, nosniff, attachment, dominio sandbox, cuarentena, políglotas, SVG/HTML/Office/PDF) y autenticación con tokens (JWT de vida corta, refresh revocable y rotado, cookies HttpOnly/Secure/SameSite, BFF, sesiones de servidor, revocación al cambiar contraseña o cerrar sesión en todos los dispositivos). Úsala siempre que un diseño, PR o incidente toque carga o descarga de archivos, previsualización de adjuntos, login, logout, JWT, OAuth, almacenamiento de tokens en el navegador, \"el usuario cambió la contraseña y el atacante sigue dentro\", o código de autenticación o subida generado por IA, aunque el usuario no hable de seguridad.",
-      "version": "1.0.0",
-      "fuentes": "TheDebugDuck: 02, 12",
+      "description": "Criterio de seguridad para aplicaciones y suites SaaS multitenant — aislamiento por inquilino (tenant desde el token verificado, filtros fail-closed, RLS, inquilino en cachés, colas, idempotencia y auditoría, acceso de soporte, baja de inquilinos), OAuth 2.0/OIDC y JWT (audiencia por sistema, typ, PKCE, BFF, revocación entre sistemas, sin tokens en localStorage), archivos subidos (magic bytes, Content-Type del servidor, sandbox), cadena de suministro y puertas de CI (fijación, SBOM, secretos, builds sin mocks ni credenciales de prueba) y revisiones OWASP ASVS 5.0, Top 10:2025 y API Security Top 10 2023 con veredicto por capítulo y kit de pruebas adversariales. Úsala siempre que un diseño, PR, revisión o incidente toque login, logout, tokens, autorización, multi-tenant, IdP federado, subida o descarga de archivos, pipelines o despliegues de un sistema con datos de clientes, o cuando pidan una auditoría de seguridad, aunque el usuario no hable de seguridad ni de OWASP.",
+      "version": "2.0.0",
+      "fuentes": "TheDebugDuck: 02, 12; normas públicas: OWASP ASVS 5.0.0, Top 10:2025, API Security Top 10 2023, Multi-Tenant Security Cheat Sheet, NIST SSDF 1.1, RFC 9700/9068/7636/8725/8693",
       "relacionadas": [
         "contratos-api",
+        "datos-persistencia",
         "resiliencia-operacion",
         "consistencia-distribuida"
       ],
       "ruta": "skills/seguridad/seguridad-aplicaciones/SKILL.md",
       "recursos": [
         "references/02-validacion-de-archivos.md",
-        "references/12-jwt-diseno-seguro.md"
+        "references/12-jwt-diseno-seguro.md",
+        "references/aislamiento-multitenant.md",
+        "references/cadena-de-suministro-y-ci.md",
+        "references/kit-adversarial-saas.md",
+        "references/mapeo-asvs-5.md",
+        "references/oauth-oidc-y-tokens.md"
       ]
     }
   ],

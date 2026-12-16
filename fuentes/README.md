@@ -5,6 +5,7 @@ Registro del origen de todo el conocimiento de la biblioteca. Cada skill declara
 | Fuente | Tipo | Skills que alimenta | Fecha de análisis | Detalle |
 |---|---|---|---|---|
 | TheDebugDuck (YouTube, 48 videos largos) | Casos de producción explicados con metáforas | todas las actuales | 2026-09-28 | [thedebugduck/](thedebugduck/README.md) |
+| Normas públicas de seguridad (OWASP, NIST, IETF, legislación peruana) | Estándares y RFC | `seguridad-aplicaciones` | 2026-12-16 | [normas-publicas/](normas-publicas/README.md) |
 
 ## Reglas para añadir una fuente
 
