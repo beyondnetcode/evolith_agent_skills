@@ -40,3 +40,5 @@
   - Las sesiones de servidor no son inherentemente inescalables: un store en memoria (Redis) sostiene alto tráfico; la tabla SQL por clic es el anti-patrón, no el modelo stateful en sí (complemento).
   - Revocación de tokens: RFC 7009 (complemento).
   - ASR: "stakeless" = stateless; "Oout" = OAuth; "JWP" = JWT; "Reis" = Redis; "Oasp" = OWASP; "cookiet only" = cookie HttpOnly.
+
+- **Actualización (complemento, 2026-12):** en una suite donde varios sistemas confían en un mismo IdP, completa esta referencia con [`oauth-oidc-y-tokens.md`](oauth-oidc-y-tokens.md): audiencia por sistema, `typ: at+jwt`, PKCE y BFF, revocación que alcance a todos los sistemas, sin secretos HS256 compartidos y sin ROPC.
